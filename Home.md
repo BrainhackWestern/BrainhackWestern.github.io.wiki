@@ -1,1 +1,4 @@
-Welcome to the BrainhackWestern.github.io wiki!
+# Welcome to the Brainhack Western Wiki!
+
+*Projects
+*Frequently Asked Questions
