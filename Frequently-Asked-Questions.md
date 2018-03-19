@@ -16,4 +16,4 @@ Yes! Breakfast, lunch, dinner, snacks, non-alcoholic beverages, and coffee will 
 Please bring your own laptop, cables, chargers, USB sticks, and some form of identification (e.g. Student card or Driver's licence). Also bring anything else you may need to work on your project (hardware, datasets etc.)
 
 ### What if I don't know how to code?
-Learning is an important component of a Brainhack. There will be tutorials and experts around to answer questions. Don't miss the Friday morning install-fest where you can get your machine appropriately configured for neuroscience hacking!
+Learning is an important component of a Brainhack. There will be tutorials and experts around to answer questions.
