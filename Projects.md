@@ -3,8 +3,8 @@ Welcome to the project page of Brainhack Western 2018! Please post a short descr
 ### Table of contents
 The projects are ordered based on when participants added them. Here's an alphabetical list if you're here browsing. Make sure to add your own when you update this wiki page.
 
-[BIDS-ify NeuroBEER](#bidsify-neurobeer)
-[prepdwi](#prepdwi) 
+* [BIDS-ify NeuroBEER](#bidsify-neurobeer)
+* [prepdwi](#prepdwi) 
 
 #### BIDS-ify NeuroBEER
 Jason Kai and anyone else who wants to help
