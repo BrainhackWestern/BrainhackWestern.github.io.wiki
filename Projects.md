@@ -4,8 +4,14 @@ Welcome to the project page of Brainhack Western 2018! Please post a short descr
 The projects are ordered based on when participants added them. Here's an alphabetical list if you're here browsing. Make sure to add your own when you update this wiki page.
 
 [BIDS-ify NeuroBEER](#bidsify-neurobeer)
+[prepdwi](#prepdwi) 
 
 #### BIDS-ify NeuroBEER
 Jason Kai and anyone else who wants to help
 
 The [NeuroBundle Extraction and Evaluation Resource](https://github.com/kaitj/neurobeer) is a data-driven tractography clustering tool. With the current version of this tool, the user can perform tractography based on geometric features, or quantitative MRI characteristics (e.g. fractional anisotropy). However, there is no enforced standard in how each user structures their files or directory. Our goal with this project is is to adopt and implement BIDS file standards to the tool such that users can point the BIDS folders and tell it what type of information to use in the clustering.
+
+#### prepdwi BIDS app
+Ali Khan and any potential *users* of DWI or pipeline developers
+
+The prepdwi app (https://github.com/khanlab/prepdwi) is a BIDS app under development that performs pre-processing (denoise, unring, top-up, eddy, bedpost, T1 registration, gradient unwarping, kurtosis, atlas registration.. ) of DWI data, and also currently generates probabilistic tractography matrices using FSL probtrack, and BIDS-style output. The goal is to further improve the app by having new users apply it to their data, add new features requested by users, and fix any bugs that are found! Planning to have an informal intro session during the hackathon to get new users started.
