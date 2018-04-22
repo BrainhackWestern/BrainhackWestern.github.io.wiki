@@ -3,11 +3,11 @@ Welcome to the project page of Brainhack Western 2018! Please post a short descr
 ### Table of contents
 The projects are ordered based on when participants added them. Here's an alphabetical list if you're here browsing. Make sure to add your own when you update this wiki page.
 
-* [autobids CFMM] 
+* [autobids CFMM]
 * [BIDS-ify NeuroBEER](#bidsify-neurobeer)
 * [prepdwi](#prepdwi) 
 
-#### autobids 
+#### autobids CFMM
 Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automated BIDS conversion
 Lead: Khan Lab
 
