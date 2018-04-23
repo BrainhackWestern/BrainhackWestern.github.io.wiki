@@ -6,7 +6,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [autobids CFMM](#autobids-cfmm)
 * [BIDS-ify NeuroBEER](#bidsify-neurobeer)
 * [prepdwi](#prepdwi) 
-* [task BIDS GUI] (#taskgui)
+* [task BIDS GUI](#taskgui)
 
 #### autobids CFMM <a name=autobids-cfmm></a>
 Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automated BIDS conversion
