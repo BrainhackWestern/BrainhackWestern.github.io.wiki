@@ -6,7 +6,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [autobids CFMM](#autobids-cfmm)
 * [BIDS-ify NeuroBEER](#bidsify-neurobeer)
 * [prepdwi](#prepdwi) 
-* [task BIDS GUI](#taskgui)
+* [task-based fMRI BIDS GUI](#taskgui)
 
 #### autobids CFMM <a name=autobids-cfmm></a>
 Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automated BIDS conversion
@@ -24,7 +24,7 @@ Ali Khan and any potential users of DWI or pipeline developers
 
 The prepdwi app (https://github.com/khanlab/prepdwi) is a BIDS app under development that performs pre-processing (denoise, unring, top-up, eddy, bedpost, T1 registration, gradient unwarping, kurtosis, atlas registration.. ) of DWI data, and also currently generates probabilistic tractography matrices using FSL probtrack, and BIDS-style output. The goal is to further improve the app by having new users apply it to their data, add new features requested by users, and fix any bugs that are found! Planning to have an informal intro session during the hackathon to get new users started.
 
-#### task BIDS GUI<a name=taskgui></a>
+#### task-based fMRI BIDS GUI<a name=taskgui></a>
 Olivia Stanley and any potential users of BIDS who do task based experiments
 
 Creation of a graphical user interface for tasked based fMRI users who use the autobids pipeline. This interface would allow for the creation of the task based json files needed with BIDS that could then be included in autobids conversion. All task based experimenters should come share what they need to save about their experiments in order to have a usuable tool.
