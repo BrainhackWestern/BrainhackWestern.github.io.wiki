@@ -6,6 +6,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [autobids CFMM](#autobids-cfmm)
 * [BIDS-ify NeuroBEER](#bidsify-neurobeer)
 * [prepdwi](#prepdwi) 
+* [task BIDS GUI] (#taskgui)
 
 #### autobids CFMM <a name=autobids-cfmm></a>
 Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automated BIDS conversion
@@ -26,3 +27,4 @@ The prepdwi app (https://github.com/khanlab/prepdwi) is a BIDS app under develop
 #### task BIDS GUI<a name=taskgui></a>
 Olivia Stanley and any potential users of BIDS who do task based experiments
 
+Creation of a graphical user interface for tasked based fMRI users who use the autobids pipeline. This interface would allow for the creation of the task based json files needed with BIDS that could then be included in autobids conversion. All task based experimenters should come share what they need to save about their experiments in order to have a usuable tool.
