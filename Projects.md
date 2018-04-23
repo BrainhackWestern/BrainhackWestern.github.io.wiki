@@ -10,7 +10,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 #### autobids CFMM <a name=autobids-cfmm></a>
 Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automated BIDS conversion
-Lead: Khan Lab
+* Lead: Khan Lab
 
 The [autobids](https://github.com/khanlab/autobids) platform provides automated BIDS conversion after acquisition of your data, providing users with already converted and (optionally) post-processed data ready to use shortly after acquiring the scan. Our goal is to set-up as many projects as possible over the hackathon! 
 
