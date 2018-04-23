@@ -22,3 +22,7 @@ The [NeuroBundle Extraction and Evaluation Resource](https://github.com/kaitj/ne
 Ali Khan and any potential users of DWI or pipeline developers
 
 The prepdwi app (https://github.com/khanlab/prepdwi) is a BIDS app under development that performs pre-processing (denoise, unring, top-up, eddy, bedpost, T1 registration, gradient unwarping, kurtosis, atlas registration.. ) of DWI data, and also currently generates probabilistic tractography matrices using FSL probtrack, and BIDS-style output. The goal is to further improve the app by having new users apply it to their data, add new features requested by users, and fix any bugs that are found! Planning to have an informal intro session during the hackathon to get new users started.
+
+#### task BIDS GUI<a name=taskgui></a>
+Olivia Stanley and any potential users of BIDS who do task based experiments
+
