@@ -5,6 +5,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 * [autobids CFMM](#autobids-cfmm)
 * [BIDS-ify NeuroBEER](#bidsify-neurobeer)
+* [MRS BIDS Extensions Proposal](#mrs-bids)
 * [prepdwi](#prepdwi) 
 * [task-based fMRI BIDS GUI](#taskgui)
 
@@ -18,6 +19,14 @@ The [autobids](https://github.com/khanlab/autobids) platform provides automated 
 Jason Kai and anyone else who wants to help
 
 The [NeuroBundle Extraction and Evaluation Resource](https://github.com/kaitj/neurobeer) is a data-driven tractography clustering tool. With the current version of this tool, the user can perform tractography based on geometric features, or quantitative MRI characteristics (e.g. fractional anisotropy). However, there is no enforced standard in how each user structures their files or directory. Our goal with this project is is to adopt and implement BIDS file standards to the tool such that users can point the BIDS folders and tell it what type of information to use in the clustering.
+
+#### MRS BIDS Extension Proposal <a name=mrs-bids></a>
+Dickson Wong, any potential users or developers of MRS and MRS analysis pipelines
+
+The current BIDS standard (http://bids.neuroimaging.io/) does not accommodate spectroscopy data. The aim of the project is come up with a proposal for a spectroscopy extension to the BIDS standard. Specifically the goals are:
+* to review the current BIDS standard and the existing extension proposals (PET, EEG, MEG, etc.)
+* to review what has already been accomplished in terms of a MRS BIDS extension
+* to draft a document describing the proposed MRS BIDS extension
 
 #### prepdwi BIDS app<a name=prepdwi></a>
 Ali Khan and any potential users of DWI or pipeline developers
