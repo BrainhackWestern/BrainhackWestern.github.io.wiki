@@ -9,6 +9,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [prepdwi](#prepdwi) 
 * [task-based fMRI BIDS GUI](#taskgui)
 * [autobids to single-trial GLM](#singletrialGLM)
+* [BIDS-electrodes](#bids-electrodes)
 
 #### autobids CFMM <a name=autobids-cfmm></a>
 Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automated BIDS conversion
@@ -43,3 +44,8 @@ Creation of a graphical user interface for tasked based fMRI users who use the a
 Jordan DeKraker, Khan and Kohler labs, anyone doing task-based fMRI
 
 The goal of this project is to extend [autobids CFMM](#autobids-cfmm) for task-based fMRI data to perform first-level analysis using single-trial GLM with [this method](https://www.sciencedirect.com/science/article/pii/S1053811911010081). This is the most general form of first-level analysis, and subsequently trials can be grouped into any configuration of conditions. Inputs will be either a list of event onsets (which can later be grouped into conditions by the experimenter) or outputs from project [task-based fMRI BIDS GUI](#taskgui). This analysis will be performed in the [SPM BIDS App](https://github.com/BIDS-Apps/SPM).
+
+#### bids-electrodes</a>
+Jonathan C. Lau, Ben Corrigan, Khan and Peters labs, all welcome!
+
+This project will involve establishing a local working group of researchers and clinicians interested in intracranial electrode data. We will focus on unique challenges in this study population related to data curation, organization, and analysis. To name a few, some of the issues include: participant confidentiality/defacing of data, organization of data (imaging, electrophysiology, electrode location), fusion of electrode location data, the variety of electrode types/dimensions/vendors, fusion of electrophysiological data with imaging data, stimulation data versus recording data (and different parameters), micro-electrode versus local field potential data, cross-species compatibility, etc. We will start by working through the existing [BIDS-iEEG specifications (BEP010)](https://docs.google.com/document/d/1qMUkoaXzRMlJuOcfTYNr3fTsrl4SewWjffjMD5Ew6GY/edit), [BIDS-EEG specifications (BEP006)](https://docs.google.com/document/d/1ArMZ9Y_quTKXC-jNXZksnedK2VHHoKP3HCeO5HPcgLE/edit), and [BIDS-MEG specifications (BEP008)](https://docs.google.com/document/d/1FWex_kSPWVh_f4rKgd5rxJmxlboAPtQlmBc1gyZlRZM/edit) together. Deliverables may include recommending modifications to the original specifications based on how compatible existing specs are with local needs/experiences. Specific spin-off projects (e.g. new specs, BIDS-apps) will be guided by local perceived priorities as well as suggestions from the greater (global) BIDS/BrainHack community.
