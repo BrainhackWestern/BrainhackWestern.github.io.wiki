@@ -4,12 +4,12 @@ Welcome to the project page of Brainhack Western 2018! Please post a short descr
 The projects are ordered based on when participants added them. Here's an alphabetical list if you're here browsing. Make sure to add your own when you update this wiki page.
 
 * [autobids CFMM](#autobids-cfmm)
+* [autobids to single-trial GLM](#singletrialGLM)
+* [BIDS-electrodes](#bids-electrodes)
 * [BIDS-ify NeuroBEER](#bidsify-neurobeer)
 * [MRS BIDS Extensions Proposal](#mrs-bids)
 * [prepdwi](#prepdwi) 
 * [task-based fMRI BIDS GUI](#taskgui)
-* [autobids to single-trial GLM](#singletrialGLM)
-* [BIDS-electrodes](#bids-electrodes)
 
 #### autobids CFMM <a name=autobids-cfmm></a>
 Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automated BIDS conversion
