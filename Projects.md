@@ -8,6 +8,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [MRS BIDS Extensions Proposal](#mrs-bids)
 * [prepdwi](#prepdwi) 
 * [task-based fMRI BIDS GUI](#taskgui)
+* [autobids to single-trial GLM](#singletrialGLM)
 
 #### autobids CFMM <a name=autobids-cfmm></a>
 Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automated BIDS conversion
@@ -37,3 +38,8 @@ The prepdwi app (https://github.com/khanlab/prepdwi) is a BIDS app under develop
 Olivia Stanley and any potential users of BIDS who do task based experiments
 
 Creation of a graphical user interface for tasked based fMRI users who use the autobids pipeline. This interface would allow for the creation of the task based json files needed with BIDS that could then be included in autobids conversion. All task based experimenters should come share what they need to record for their experiment to make the tool a flexible as possible.
+
+#### autobids to single-trial GLM<a name=singletrialGLM></a>
+Jordan DeKraker, Khan and Kohler labs, and any functional imagers interested in automation and reproducible pipelines!
+
+The goal of this project is to extend [autobids CFMM](#autobids-cfmm) to perform first-level analysis using single-trial GLM with this [method](https://www.sciencedirect.com/science/article/pii/S1053811911010081). This is the most general form of first-level analysis, and subsequently trials can be grouped into any configuration of conditions. Inputs will be either a list of event onsets (which can later be grouped into conditions by the experimenter) or outputs from project [task-based fMRI BIDS GUI](#taskgui). If possible, computations will be performed using the [SPM BIDS App](https://github.com/BIDS-Apps/SPM).
