@@ -1,1 +1,1 @@
-Welcome to the project page of Brainhack Western 2018! A short description of the tutorials are available below.
+Welcome to the tutorial page of Brainhack Western 2018! A short description of the tutorials are available below.
