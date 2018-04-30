@@ -3,15 +3,15 @@ Welcome to the tutorial page of Brainhack Western 2018! A short description of t
 ### Table of contents
 The projects are ordered based on when participants added them. Here's an alphabetical list if you're here browsing. Make sure to add your own when you update this wiki page.
 
-* [Neuroanatomy and 3D Slicer](#neuroanatomy)
 * [Containers and Singularity](#containers-singularity)
+* [Neuroanatomy and 3D Slicer](#neuroanatomy)
 
 ### Hands-On Tutorial: Intro to Neuroanatomy and 3D Slicer <a name=neuroanatomy></a>
 
 Organizers: Jonathan C. Lau, John Demarco, Geetika Gupta
 
 #### Synopsis
-Over the last year, our group has created a neuroanatomy and 3D Slicer tutorial that is used to help orient new members on key concepts central to neuroimaging and visualization. We will go over basic neuroanatomy within the 3D Slicer interface focussing on visualization of brain volumes, major brain structures, and the selection of landmarks within Slicer.
+Over the last year, our group has created a neuroanatomy and 3D Slicer protocol/tutorial that is used to help orient new members on key concepts central to neuroimaging and visualization. We will go over basic neuroanatomy within the 3D Slicer interface focussing on visualization of brain volumes, major brain structures, and the selection of landmarks within Slicer.
 
 ![](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/master/img/figure1_landmarks.png)
 
@@ -24,6 +24,9 @@ Over the last year, our group has created a neuroanatomy and 3D Slicer tutorial 
 
 #### How to Prepare:
 * Install [3D Slicer version 4.6.2](http://slicer.kitware.com/midas3/folder/274) (Note: newer versions may work but the tutorial was tested with 4.6.2).
+
+#### Post-Tutorial
+* You will be sent a post-tutorial email summarizing how well your landmark placements were relative to our normative sample.
 
 ### Hands-On Tutorial: Containers & Singularity <a name=containers-singularity></a>
 * 
