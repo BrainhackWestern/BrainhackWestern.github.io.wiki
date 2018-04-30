@@ -13,6 +13,8 @@ Organizers: Jonathan C. Lau, John Demarco, Geetika Gupta
 #### Synopsis
 Over the last year, our group has created a neuroanatomy and 3D Slicer tutorial that is used to help orient new members on key concepts central to neuroimaging and visualization. We will go over basic neuroanatomy within the 3D Slicer interface focussing on visualization of brain volumes, major brain structures, and the selection of landmarks within Slicer.
 
+![](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/master/img/figure1_landmarks.png)
+
 #### By the end of the tutorial, you will:
 1. Have an understanding of basic neuroanatomy
 2. Have an understanding of basic imaging concepts (coronal, sagittal, axial views; radiological versus neurological views) and how to move around a brain volume
