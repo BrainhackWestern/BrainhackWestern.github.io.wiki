@@ -17,4 +17,5 @@ Over the last year, our group has created a neuroanatomy and 3D Slicer tutorial 
 ## How to Prepare:
 * Install [3D Slicer version 4.6.2](http://slicer.kitware.com/midas3/folder/274) (Note: newer versions may work but the tutorial was tested with 4.6.2).
 
-# Hands-On Tutorial: Intro to Neuroanatomy and 3D Slicer
+# Hands-On Tutorial: Containers & Singularity
+* 
