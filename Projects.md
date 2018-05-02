@@ -10,6 +10,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 * [MRS BIDS Extension Proposal](#mrs-bids)
 * [prepdwi](#prepdwi) 
 * [task-based fMRI BIDS GUI](#taskgui)
+* [BIDS history](#bids-history)
 
 #### autobids CFMM <a name=autobids-cfmm></a>
 Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automated BIDS conversion
@@ -52,3 +53,9 @@ The goal of this project is to extend [autobids CFMM](#autobids-cfmm) for task-b
 Jonathan C. Lau, Ben Corrigan, Khan and Peters labs, all welcome!
 
 This project will involve establishing a local working group of researchers and clinicians interested in intracranial electrode data. We will focus on unique challenges in this study population related to data curation, organization, and analysis. To name a few, some of the issues include: participant confidentiality/defacing of data, organization of data (imaging, electrophysiology, electrode location), fusion of electrode location data, the variety of electrode types/dimensions/vendors, fusion of electrophysiological data with imaging data, stimulation data versus recording data (and different parameters), micro-electrode versus local field potential data, cross-species compatibility, etc. We will start by working through the existing [BIDS-iEEG specifications (BEP010)](https://docs.google.com/document/d/1qMUkoaXzRMlJuOcfTYNr3fTsrl4SewWjffjMD5Ew6GY/edit), [BIDS-EEG specifications (BEP006)](https://docs.google.com/document/d/1ArMZ9Y_quTKXC-jNXZksnedK2VHHoKP3HCeO5HPcgLE/edit), and [BIDS-MEG specifications (BEP008)](https://docs.google.com/document/d/1FWex_kSPWVh_f4rKgd5rxJmxlboAPtQlmBc1gyZlRZM/edit) together. Deliverables may include recommending modifications to the original specifications based on how compatible existing specs are with local needs/experiences. Specific spin-off projects (e.g. new specs, BIDS-apps) will be guided by local perceived priorities as well as suggestions from the greater (global) BIDS/BrainHack community.
+
+#### BIDS-history</a>
+Yiming Xiao and anyone interested in adding processing history to BIDS format
+
+As often processed data don't contain the record of relevant processing steps previously done, it can be confusing when new users need to access the data and conduct their own processing and analysis.
+The goal of the project is to add such a record in a standard format to improve the documentation of image processing.
