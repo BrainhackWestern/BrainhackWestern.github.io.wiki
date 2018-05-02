@@ -17,6 +17,8 @@ Anyone wishing to set-up their ongoing CFMM (3T or 7T) protocol for fully-automa
 
 The [autobids](https://github.com/khanlab/autobids) platform provides automated BIDS conversion after acquisition of your data, providing users with already converted and (optionally) post-processed data ready to use shortly after acquiring the scan. Our goal is to set-up as many projects as possible over the hackathon! 
 
+To set up your study fill out the form here: [https://goo.gl/forms/J38560Im1h4jtKi12](https://goo.gl/forms/J38560Im1h4jtKi12)
+
 #### BIDS-ify NeuroBEER <a name=bidsify-neurobeer></a>
 Jason Kai and anyone else who wants to help
 
