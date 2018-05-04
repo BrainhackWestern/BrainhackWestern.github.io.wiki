@@ -59,3 +59,11 @@ Yiming Xiao and anyone interested in adding processing history to BIDS format
 
 As often processed data don't contain the record of relevant processing steps previously done, it can be confusing when new users need to access the data and conduct their own processing and analysis.
 The goal of the project is to add such a record in a standard format to improve the documentation of image processing.
+
+#### Landmark Placement Validator</a>
+Patrick J. Park, Jonathan C. Lau, Olivia Stanley and anyone else interested!
+
+We will be working on further developing a web app for validating the placement of fiducials on anatomical landmarks. While an initial proof-of-concept web page has been deployed, we will be working on improving the following features (also up for new suggestions):
+- metrics calculation
+- backend stabilization
+- UI improvements
