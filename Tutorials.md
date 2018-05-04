@@ -8,7 +8,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 ### Hands-On Tutorial: Intro to Neuroanatomy and 3D Slicer <a name=neuroanatomy></a>
 
-Organizers: Jonathan C. Lau, John Demarco, Geetika Gupta
+Organizers: Jonathan C. Lau, John Demarco, Geetika Gupta, Kayla Ferko
 
 #### Synopsis
 Over the last year, our group has created a neuroanatomy and 3D Slicer protocol/tutorial that is used to help orient new members on key concepts central to neuroimaging and visualization. We will go over basic neuroanatomy within the 3D Slicer interface focussing on visualization of brain volumes, major brain structures, and the selection of landmarks within Slicer.
@@ -24,6 +24,7 @@ Over the last year, our group has created a neuroanatomy and 3D Slicer protocol/
 
 #### How to Prepare:
 * Install [3D Slicer version 4.6.2](http://slicer.kitware.com/midas3/folder/274) (Note: newer versions may work but the tutorial was tested with 4.6.2).
+* Bring a MOUSE! (much easier to navigate Slicer with one)
 
 #### Post-Tutorial
 * You will be sent a post-tutorial email summarizing how well your landmark placements were relative to our normative sample.
