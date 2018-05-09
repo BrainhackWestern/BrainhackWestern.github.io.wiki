@@ -39,8 +39,12 @@ All of our videos from the first two educational days (MRI Physics, Data Standar
 
 ### Project Summaries<a name=summary></a>
 Over the course of the week, we've seen a number of projects come together. Here are some pictures during the project wrap up.
+##### Web-Based Fiducial Landmark Validator
 ![](https://pbs.twimg.com/media/DcicofXXkAAXNJg.jpg:large)
+##### MRS BIDS
 ![](https://pbs.twimg.com/media/DcicO4vVAAAeFb8.jpg:large)
 ![](https://pbs.twimg.com/media/DcicOQlUQAAnPAD.jpg:large)
+##### BIDS to single-trial GLM
 ![](https://pbs.twimg.com/media/DcicM2-VQAYLxoU.jpg:large)
+##### BIDS Electrodes
 ![](https://pbs.twimg.com/media/DcicNgLUQAA32ox.jpg:large)
