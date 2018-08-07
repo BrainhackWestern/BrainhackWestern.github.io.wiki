@@ -20,7 +20,7 @@ All of our videos from the first two educational days (MRI Physics, Data Standar
 
 #### Day 1 (MRI Physics)
 * [Introduction to MRI (Ravi Menon)](https://youtu.be/fbG0pd3d93o)
-* [Image Formation & Qantitative MRI (Corey Baron)](https://youtu.be/lbmJBLUBG4E)
+* [Image Formation & Quantitative MRI (Corey Baron)](https://youtu.be/lbmJBLUBG4E)
 * [Diffusion MRI (Corey Baron)](https://youtu.be/AWmt-KDZavg)
 * [Functional MRI (Ravi Menon)](https://youtu.be/YRU4YrK-xDo)
 * [MR Spectroscopy & Chemical Exchange Saturation Transfer (Rob Bartha)](https://youtu.be/AJqTsh3XOP8)
