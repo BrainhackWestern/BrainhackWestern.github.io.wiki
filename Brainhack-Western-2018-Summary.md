@@ -5,7 +5,7 @@ Welcome to the project page of Brainhack Western 2018! We would like to thank al
 ![Western](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/master/img/western_logo.png) 
 
 The focus of our event was data standardisation, open-science, and education. To that end, we introduced a few awards to encourage adaption of the BIDS standard, novelty, and most helpful educator:
-* BIDS Standard: TBA
+* BIDS Standard: Geoffrey Ngo, Jordan DeKraker, HY
 * Novelty: MRS-BIDS (Dickson Wong, Maryam Mozaffari, Yiming Xiao, Jenny Chan)
 * Educator: Jonathan C. Lau
 
