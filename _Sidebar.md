@@ -1,1 +1,0 @@
-Archive containing material from Brainhack Western 2018
