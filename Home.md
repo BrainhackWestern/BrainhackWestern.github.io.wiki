@@ -9,6 +9,6 @@ Below you will find information about regarding projects and tutorials at Brainh
 ***
 ## Archives
 ### 2018
-* [Projects](https://github.com/BrainhackWestern/BrainhackWestern.github.io/wiki/Projects)
-* [Tutorials](https://github.com/BrainhackWestern/BrainhackWestern.github.io/wiki/Tutorials)
-* [Brainhack Western 2018 Summary](https://github.com/BrainhackWestern/BrainhackWestern.github.io/wiki/Brainhack-Western-2018-Summary)
+* [Projects](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2018/wiki/Projects2018.md)
+* [Tutorials](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2018/wiki/Tutorials2018.md)
+* [Brainhack Western 2018 Summary](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2018/wiki/Summary2018.md)
