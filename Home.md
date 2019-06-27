@@ -5,10 +5,12 @@ Below you will find information about regarding projects and tutorials at Brainh
 * [Projects](https://github.com/BrainhackWestern/BrainhackWestern.github.io/wiki/Projects)
 * [Tutorials](https://github.com/BrainhackWestern/BrainhackWestern.github.io/wiki/Tutorials)
 * [Frequently Asked Questions (FAQs)](https://github.com/BrainhackWestern/BrainhackWestern.github.io/wiki/Frequently-Asked-Questions)
+* [Archives](#archives)
+  * [2018](#bhg2018)
 
 ***
-## Archives
-### 2018
+## Archives <a name=archives></a>
+### 2018 <a name=bhg2018></a>
 * [Projects](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2018/wiki/Projects2018.md)
 * [Tutorials](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2018/wiki/Tutorials2018.md)
 * [Summary](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2018/wiki/Summary2018.md)
