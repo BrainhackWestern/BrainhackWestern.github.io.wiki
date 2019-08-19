@@ -7,7 +7,7 @@ Brainhack is an academically oriented hackathon which connects researchers from 
 Any students (undergraduate/graduate), post-docs, staff, faculty, or clinicians with an interest in coding, neuroscience or neuroimaging are encouraged to participate.
 
 ### How much does it cost?
-The cost of the event is free! You still need to register however!
+The cost of the event is $5 CAD!
 
 ### Will there be food?
 Yes! Breakfast, lunch, dinner, snacks, non-alcoholic beverages, and coffee will be provided throughout the event. Please indicate any dietary restrictions when you register.
