@@ -36,11 +36,13 @@ Coming soon...
 
 ### Intro to Machine Learning <a name=ml></a>
 
-Organizers: TBA
+### Intro to Machine Learning <a name=ml></a>
+
+Organizers: Jordan DeKraker and Haider Al-Tahan
 
 #### Synposis
 
-Coming soon...
+This tutorial will be broken up into a theoretical (~1hr) and practical component (~2hr). The theoretical component will provide 1) a basic overview of neural networks (NNs) and backpropagation, 2) an overview of several key NN architectures including convolutional and recurrent networks their applications, and 3) an open discussion of active areas of NN research. The practical component of this tutorial will provide hand-on experience in Tensorflow (please install beforehand). Topics will include 1) organization of code into classes, functions, and the Tensorgraph, 2) examples of feedforward and convolutional networks for real problems using high-level Tensorflow tools such as built-in Keras functions, and 3) an open session for exploring and adapting existing NNs or for helping attendees build their own networks.
 
 ### Intro to Diffusion Tensor Imaging (DTI) <a name=dti></a>
 
