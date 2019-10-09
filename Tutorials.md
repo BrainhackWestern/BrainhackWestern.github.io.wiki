@@ -10,6 +10,8 @@ The tutorials are ordered based on when participants added them. Here's an alpha
 * [Intro to Image Manipulation](#image_manip)
 * [Intro to Machine Learning](#ml)
 
+***
+
 ### Intro to Image Manipulation <a name=image_manip></a>
 
 Organizers: TBA
