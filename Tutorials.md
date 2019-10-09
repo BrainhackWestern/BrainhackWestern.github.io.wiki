@@ -48,7 +48,7 @@ Organizers: TBA
 
 #### Synposis
 
-This tutorial will go over the basics to process data from MRI acquisitions to computing diffusion tensors and tracking the structural connectome. Minimal preprocessing steps will be explained. All content will be performed using Jupyter notebooks in the spirit of reproducible and open science! It is recommended (though not required) to attend the [Intro to Image Manipulation](#image_manip) tutorial.
+This tutorial will go over the basics to process data from MRI acquisitions to computing diffusion tensors and tracking the structural connectome. Minimal preprocessing steps will be explained. All content will be performed using Jupyter notebooks and [`dipy`](http://dipy.org) in the spirit of reproducible and open science! It is recommended (though not required) to attend the [Intro to Image Manipulation](#image_manip) tutorial.
 
 ### Intro to Functional Near-Infrared Spectroscopy (fNIRS) <a name=fnirs></a>
 
