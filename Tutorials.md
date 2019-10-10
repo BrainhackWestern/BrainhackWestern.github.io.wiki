@@ -36,8 +36,6 @@ Coming soon...
 
 ### Intro to Machine Learning <a name=ml></a>
 
-### Intro to Machine Learning <a name=ml></a>
-
 Organizers: Jordan DeKraker and Haider Al-Tahan
 
 #### Synposis
