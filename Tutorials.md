@@ -14,14 +14,14 @@ The tutorials are ordered based on when participants added them. Here's an alpha
 
 ### Intro to Image Manipulation <a name=image_manip></a>
 
-Organizers: TBA
+Organizers: Olivia Stanley & Jason Kai
 
 #### Synposis
 This tutorial will teach one to manipulate and transform neuroimaging data using Python with commonly used. First, an understanding of how MRI data is represented in Python will be discussed followed by hands-on tasks such as basic manipulation of neuroimaging MRI data. All content will be performed using Jupyter notebooks in the spirit of reproducible and open science!
 
 ### Intro to fMRI <a name=fmri></a>
 
-Organizers: TBA
+Organizers: Suzanne Witt & Justine Clery
 
 #### Synposis
 In this tutorial, minimally preprocessing of functional data using `fmriprep` will be discussed and the steps the tool performs. Following preprocessing, the data will be cleaned and made workable through motion cleaning and dimensionality reduction. The final component of the tutorials involves functional connectivity analysis. All content will be performed using Jupyter notebooks in the spirit of reproducible and open science! It is recommended (thhough not required) to attend the [Intro to Image Manipulation](#image_manip) tutorial.
