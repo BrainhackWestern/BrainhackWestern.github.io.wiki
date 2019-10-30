@@ -13,7 +13,7 @@ The cost of the event is $5 CAD!
 We are happy to announce travel awards are available for potential attendees who reside outside of London, Ontario (ie. attend Fanshawe College / Western University). Travel awards will cover the cost of registration, housing, food, and travel! See the form [here](https://docs.google.com/forms/d/1ValOxoS5qFmr_mt9gHsCcUdLxGQnYyOfnVYrv3ZYEow/edit)! 
 
 ### Will there be food?
-Yes! Breakfast, lunch, dinner, snacks, non-alcoholic beverages, and coffee will be provided throughout the event. Please indicate any dietary restrictions when you register.
+Yes! Breakfast, lunch, snacks, non-alcoholic beverages, and coffee will be provided throughout the event. Please indicate any dietary restrictions when you register.
 
 ### What should I bring?
 Please bring your own laptop, cables, chargers, USB sticks, and some form of identification (e.g. Student card or Driver's licence). Also bring anything else you may need to work on your project (hardware, datasets etc.)
