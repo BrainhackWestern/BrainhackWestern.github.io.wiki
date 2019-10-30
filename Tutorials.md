@@ -8,7 +8,7 @@ The tutorials are ordered based on when participants added them. Here's an alpha
 * [Intro to fMRI](#fmri)
 * [Intro to fNIRS](#fnirs)
 * [Intro to Image Manipulation](#image_manip)
-* [Intro to Machine Learning](#ml)
+* [Intro to Deep Learning](#ml)
 
 ***
 
@@ -34,7 +34,7 @@ Organizers: TBA
 
 Coming soon...
 
-### Intro to Machine Learning <a name=ml></a>
+### Intro to Deep Learning <a name=ml></a>
 
 Organizers: Jordan DeKraker and Haider Al-Tahan
 
