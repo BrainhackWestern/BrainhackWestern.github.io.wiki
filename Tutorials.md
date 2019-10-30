@@ -36,7 +36,7 @@ Coming soon...
 
 ### Intro to Deep Learning <a name=ml></a>
 
-Organizers: Jordan DeKraker and Haider Al-Tahan
+Organizers: Jordan DeKraker & Haider Al-Tahan
 
 #### Synposis
 
@@ -44,7 +44,7 @@ This tutorial will be broken up into a theoretical (~1hr) and practical componen
 
 ### Intro to Diffusion Tensor Imaging (DTI) <a name=dti></a>
 
-Organizers: TBA
+Organizers: Jason Kai & Olivia Stanley
 
 #### Synposis
 
@@ -52,8 +52,8 @@ This tutorial will go over the basics to process data from MRI acquisitions to c
 
 ### Intro to Functional Near-Infrared Spectroscopy (fNIRS) <a name=fnirs></a>
 
-Organizers: TBA
+Organizers: Nicolette Armstrong
 
 #### Synopsis
 
-Coming soon...
+In this session, you will get an overview of fNIRS (functional near-infrared spectroscopy), and see a live demonstration of fNIRS data acquisition and analysis. fNIRS is a relatively new neuroimaging method, that has gained in popularity over the last 20 years. fNIRS uses an array of light sensors on the surface of the scalp to detected oxygenated and deoxygenated bloodflow in cortex. fNIRS is low-cost, minimally invasive, offers reasonable spatial and temporal resolution, and is easily combined with other neuroimaging methods. In this session, we’ll discuss fNRIS methodology and applications, as well as the current state of affairs for fNIRS analysis.
