@@ -5,7 +5,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 * [Implementation of ICA Aroma ICA FIX confound regression for rodent fMRI data](#ICAAROMArodent)
 * [What do brain sound like](#zombie-brains)
-* [A BIDS/fMRIPrep app to help users decide which confounds should they include in their task-based GLM model](#confounder)
+* [confounder: A BIDS/fMRIPrep app to help users decide which confounds should they include in their task-based GLM model](#confounder)
 
 ***
 
