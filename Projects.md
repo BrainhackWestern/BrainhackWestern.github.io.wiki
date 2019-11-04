@@ -5,6 +5,7 @@ The projects are ordered based on when participants added them. Here's an alphab
 
 * [Implementation of ICA Aroma ICA FIX confound regression for rodent fMRI data](#ICAAROMArodent)
 * [What do brain sound like](#zombie-brains)
+* [A BIDS/fMRIPrep app to help users decide which confounds should they include in their task-based GLM model](#confounder)
 
 ***
 
@@ -22,7 +23,7 @@ jomanovic
 
 I'm interested in studying the relationship between brain activity (captured for instance using fMRI) and music. The basic idea is to fix a representation of the brain (waveforms, fMRI imaging data, etc) and choose the dataset consisting of such a representation which exposes the subject to various sounds ([search music](https://openfmri.org/dataset/)). By modeling the sounds as a function of brain activity, we can ask what do the brains of different people or different species sound like? This will answer the long standing question, do Zombies eat brain because they like how they sound.
 
-**confounder: A BIDS/fMRIPrep app to help users decide which confounds should they include in their task-based GLM model** <a name=confounder BIDS/fMRIPrep app></a> \
+**confounder: A BIDS/fMRIPrep app to help users decide which confounds should they include in their task-based GLM model** <a name=confounder></a> \
 Suzanne Witt
 
 I have built a BIDS/fMRIPrep app, confounder, that helps users make informed decisions about which confounds they should include in a first-level, task-based fMRI GLM to optimize model-fit.  Experimental confounds are included in first-level GLMs in an effort to control for noise.  The confounder app calculates regional R^2 model fit for task-based fMRI data, comparing different models including different sets of experimental confounds.  The functionality of the app is in place, however, one of the key aspects of a useful BIDS app is a clear output report, typically formatted as an html file.  My project is to take the graphs and numeric information exported by the confounder app and turn these files into a single, understandable html file.  
