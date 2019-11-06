@@ -37,6 +37,9 @@ We will be working on further developing a web app for validating the placement 
 current link available at http://fidvalidator.pythonanywhere.com/
 
 database construction
+
 visualization
+
 migration to heroku
+
 Tools used: Flask, Postgres, JavaScript etc. 
