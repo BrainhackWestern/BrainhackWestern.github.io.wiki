@@ -29,7 +29,8 @@ Suzanne Witt (switt4)
 
 I have built a BIDS/fMRIPrep app, confounder, that helps users make informed decisions about which confounds they should include in a first-level, task-based fMRI GLM to optimize model-fit.  Experimental confounds are included in first-level GLMs in an effort to control for noise.  The confounder app calculates regional R^2 model fit for task-based fMRI data, comparing different models including different sets of experimental confounds.  The functionality of the app is in place, however, one of the key aspects of a useful BIDS app is a clear output report, typically formatted as an html file.  My project is to take the graphs and numeric information exported by the confounder app and turn these files into a single, understandable html file.
 
-**Anatomical Fiducial (AFID) Web App** <a name=afids></a>
+**Anatomical Fiducial (AFID) Web App** <a name=afid></a>
+
 Patrick J. Park, Tristan Kuehn, Jonathan C. Lau and anyone else interested!
 
 We will be working on further developing a web app for validating the placement of fiducials on anatomical landmarks. While an initial proof-of-concept web page has been deployed, we will be working on improving the following features (also up for new suggestions):
