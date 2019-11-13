@@ -3,6 +3,7 @@ Welcome to the tutorial page of Brainhack Western 2019! A short description of t
 ### Table of contents
 The tutorials are ordered based on when participants added them. Here's an alphabetical list if you're here browsing. Make sure to add your own when you update this wiki page. 
 
+* [Anatomical Fiducials](#afids)
 * [Intro to DTI](#dti)
 * [Intro to EEG](#eeg)
 * [Intro to fMRI](#fmri)
@@ -57,3 +58,10 @@ Organizers: Nicolette Armstrong
 #### Synopsis
 
 In this session, you will get an overview of fNIRS (functional near-infrared spectroscopy), and see a live demonstration of fNIRS data acquisition and analysis. fNIRS is a relatively new neuroimaging method, that has gained in popularity over the last 20 years. fNIRS uses an array of light sensors on the surface of the scalp to detected oxygenated and deoxygenated bloodflow in cortex. fNIRS is low-cost, minimally invasive, offers reasonable spatial and temporal resolution, and is easily combined with other neuroimaging methods. In this session, we’ll discuss fNRIS methodology and applications, as well as the current state of affairs for fNIRS analysis.
+
+### Anatomical Fiducials <a name=afids></a>
+
+Organizers: Geetika Gupta & Greydon Gilmore
+
+#### Synopsis
+The tutorial will be a walkthrough of how to manually identify and mark 32 sub-cortical structures. These points are easily found in all structural MRIs and can be used to quantitatively asses subject to template and template to template registration. We will be using 3D Slicer for the tutorial, so if you are not familiar with this software it will also be a great opportunity to become familiar! It will also be a great opportunity to learn more neuroanatomy. We will spend the time walking you through how to find/place each fiducial point on an MNI template. After you have placed the 32 points, you will be able to run them through a validator, which will provide you real-time feedback on how accurate/precise you were at finding the points. THINGS TO BRING: laptop, a mouse and download/install 3D Slicer prior to the session (stable: https://download.slicer.org/).
