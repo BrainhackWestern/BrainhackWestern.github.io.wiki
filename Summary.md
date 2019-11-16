@@ -17,9 +17,9 @@ Of course, this event would not be possible without the help of our generous spo
 <img src="https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/master/img/logos/conp-pcno-logo.png" width="25%" alt="CONP"/>
 
 The focus of our event this year was an intro to neuroimaging analysis, deep learning, and of course open science. To that end, we had a few awards to hand out:
-* Most Innovative Project (based on novelty, feasibility, and application): **TBD**
-* Best Open Science Project (project making use of and contributes to open science platforms): **TBD**
-* Most Enthusiastic Team (teamwork, motivation, collaboration): **TBD**
+* Most Innovative Project (based on novelty, feasibility, and application): What do brain sound like?
+* Best Open Science Project (project making use of and contributes to open science platforms): AFIDS Validator & Artifically Intelligent Autobiographical Interviews
+* Most Enthusiastic Team (teamwork, motivation, collaboration): Is deeper better?
 
 Check out our content below for archives and a summary of our event!
 
