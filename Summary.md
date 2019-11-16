@@ -46,3 +46,5 @@ Over the course of the event, we've seen a number of projects come together. Her
 ![](https://pbs.twimg.com/media/EJcgU47WoAAsTuG?format=jpg&name=4096x4096)
 ![](https://pbs.twimg.com/media/EJcgVUSX0AEvdmU?format=jpg&name=4096x4096)
 ![](https://pbs.twimg.com/media/EJcjaqgXYAAAj9Y?format=jpg&name=large)
+![](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/master/img/2019/IMG_20191115_161611.jpg)
+![](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/master/img/2019/IMG_20191115_160535.jpg)
