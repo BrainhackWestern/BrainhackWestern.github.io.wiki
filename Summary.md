@@ -40,3 +40,9 @@ In addition, we were invited to sit in on The Western Integrative Neuroscience L
 
 ### Project Summaries<a name=summary></a>
 Over the course of the event, we've seen a number of projects come together. Here are some pictures during the project wrap up.
+
+![](https://pbs.twimg.com/media/EJcgUHaW4AAUcPl?format=jpg&name=4096x4096)
+![](https://pbs.twimg.com/media/EJcgUiPWwAEq8WJ?format=jpg&name=4096x4096)
+![](https://pbs.twimg.com/media/EJcgU47WoAAsTuG?format=jpg&name=4096x4096)
+![](https://pbs.twimg.com/media/EJcgVUSX0AEvdmU?format=jpg&name=4096x4096)
+![](https://pbs.twimg.com/media/EJcjaqgXYAAAj9Y?format=jpg&name=large)
