@@ -9,7 +9,7 @@ Any students (undergraduate/graduate), post-docs, staff, faculty, or clinicians 
 ### Will the event be in-person or virtual?
 Brainhack Western 2021 will be hybrid.  All tutorials will be held simultaneously in-person and on Zoom.  Project groups will also be encouraged to ensure both on-site and off-site members can fully participate in the "hacking".  
 
-### I am interested in attending a specific tutorial in-person, how do I do that?
+### I am interested in attending a specific tutorial in-person.  How do I do that?
 In keeping with current Western University guidelines, there will be room occupancy limits for tutorials.  As part of early registration, attendees will be able to select which tutorials they wish to attend in-person.  We will do our best to make sure that all attendees who meet the early registration deadline and select specific tutorials to attend in-person will be able to do so.  Those who miss the early registration deadline or fail to select tutorials will be accommodated if there is room.  All tutorials will be available to view live over Zoom.
 
 ### What COVID-19 rules and restrictions will be in place?
