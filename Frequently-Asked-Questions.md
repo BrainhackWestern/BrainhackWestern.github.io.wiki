@@ -22,7 +22,7 @@ The cost of the event is $10 CAD!
 Unfortunately, due to COVID-19, we are unable to accommodate off-site participants attending in-person.  If you wish to attend Brainhack Western 2021 and are not affiliated with Western University or any of its affiliates, you are more than welcome to register and attend virtually. 
 
 ### Will there be food?
-Yes! Breakfast, lunch, snacks, non-alcoholic beverages, and coffee will be provided throughout the event. Please indicate any dietary restrictions when you register.  Also, to cut down on waste, please bring your own coffee mug and/or water bottle.
+Yes! For on-site attendees, breakfast, lunch, snacks, non-alcoholic beverages, and coffee will be provided throughout the event. Please indicate any dietary restrictions when you register.  Also, to cut down on waste, please bring your own coffee mug and/or water bottle.
 
 ### What should I bring?
 Please bring your own laptop, cables, chargers, USB sticks, and some form of identification (e.g. Student card or Driver's licence). Also bring anything else you may need to work on your project (hardware, datasets etc.).
