@@ -13,6 +13,7 @@ Below you will find information about regarding projects and tutorials at Brainh
 ### 2019 <a name=bhg2019></a>
 * [Projects](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2019/wiki/Projects2019.md)
 * [Tutorials](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2019/wiki/Tutorials2019.md)
+* [Summary](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2019/wiki/Summary2019.md)
 
 ### 2018 <a name=bhg2018></a>
 * [Projects](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2018/wiki/Projects2018.md)
