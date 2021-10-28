@@ -1,30 +1,24 @@
-Welcome to the project page of Brainhack Western 2019! Please post a short description of your projects below.
+Welcome to the project page of Brainhack Western 2021! Please post a short description of your projects below.
 
 ### Table of contents
 The projects are ordered based on when participants added them. Here's an alphabetical list if you're here browsing. Make sure to add your own when you update this wiki page.
 
-* [Anatomical Fiducial webapp](#afid)
+* [BIDS - Creating the events.tsv file](#bidsevents)
 * [confounder: A BIDS/fMRIPrep app to help users decide which confounds should they include in their task-based GLM model](#confounder)
-* [Generating Seed-Based Heritability Maps of the Cortex](#seed-cortex)
-* [Implementation of ICA Aroma ICA FIX confound regression for rodent fMRI data](#ICAAROMArodent)
-* [Is deeper better?](#deepnet)
-* [What do brain sound like](#zombie-brains)
+
 
 ***
 
 ### Projects
 
-**Implementation of ICA AROMA ICA FIX confound regression for rodent fMRI data**<a name=ICAAROMArodent></a> \
-Gab-D-G
+**BIDS - Creating the events.tsv file** <a name=bidsevents></a> \
+Suzanne Witt (switt4)
 
-At this Brainhack I am planning to learn the implementation of ICA-AROMA/ICA-FIX, optimized for to work with rodent fMRI data. These algorithms use Independent Component Analysis (ICA) on the preprocessing fMRI data to detect confounding sources of signal and automatically regress these out from the fMRI timeseries.
-I will try to implement these algorithms within RABIES (https://github.com/CoBrALab/RABIES), which is an automated fMRI preprocessing pipeline for rodent images that we've developed in my lab. I am also planning to write a python package for automated confound regression based on the outputs from RABIES with a command line interface with user-specified parameters for a confound regression of interest.
-I would thus be looking forward to work with anyone who is experienced with ICA-AROMA/FIX tools, is interested in learning about fMRI preprocessing and/or software development, or would be interested in learning about RABIES!
+While most of the steps to create a valid BIDS (Brain Imaging Data Structure) directory can be automated, the events.tsv file containing all of the experimental task information still needs to be largely dealt with manually.  Making this process a bit more difficult is that for tasks that cannot be easily parameterized using just reaction time and correct responses, the current documentation is limited.  For this project, I would like to gather anyone who is at the point of needing to create events.tsv file(s) for their own study and work on creating more user-friendly documentation for creating the events.tsv file with more real-world examples.  And, if we decide it is needed, we will develop the framework for an app that will help researchers take their existing experimental output files and create a valid events.tsv file. 
 
-**What do brain sound like?** <a name=zombie-brains></a> \
-jomanovic
+**[Placeholder]
 
-I'm interested in studying the relationship between brain activity (captured for instance using fMRI) and music. The basic idea is to fix a representation of the brain (waveforms, fMRI imaging data, etc) and choose the dataset consisting of such a representation which exposes the subject to various sounds ([search music](https://openfmri.org/dataset/)). By modeling the sounds as a function of brain activity, we can ask what do the brains of different people or different species sound like? This will answer the long standing question, do Zombies eat brain because they like how they sound.
+[Placeholder text]
 
 **confounder: A BIDS/fMRIPrep app to help users decide which confounds should they include in their task-based GLM model** <a name=confounder></a> \
 Suzanne Witt (switt4)
