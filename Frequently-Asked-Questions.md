@@ -10,13 +10,13 @@ Any students (undergraduate/graduate), post-docs, staff, faculty, or clinicians 
 Brainhack Western 2021 will be hybrid.  All tutorials will be held simultaneously in-person and on Zoom.  Project groups will also be encouraged to ensure both on-site and off-site members can fully participate in the "hacking".  
 
 ### I am interested in attending a specific tutorial in-person.  How do I do that?
-In keeping with current Western University guidelines, there will be room occupancy limits for tutorials.  As part of early registration, attendees will be able to select which tutorials they wish to attend in-person.  We will do our best to make sure that all attendees who meet the early registration deadline and select specific tutorials to attend in-person will be able to do so.  Those who miss the early registration deadline or fail to select tutorials will be accommodated if there is room.  All tutorials will be available to view live over Zoom.
+In keeping with current Western University guidelines, there will be room occupancy limits for tutorials.  As part of registration, attendees will be able to select which tutorials they wish to attend in-person.  We will do our best to make sure that all attendees who meet the registration deadline and select specific tutorials to attend in-person will be able to do so.  Those who fail to select tutorials will be accommodated if there is room.  All tutorials will be available to view live over Zoom.
 
 ### What COVID-19 rules and restrictions will be in place?
 Brainhack Western 2021 will be following all Western University campus rules regarding COVID-19.  This includes mandatory COVID-19 vaccination for anyone coming on campus and masking and physical distancing when inside campus buildings.   
 
 ### How much does it cost?
-The cost of the event is $10 CAD!
+The cost of the event is $5 CAD!
 
 ### Is it possible to attend if I am not affiliated with Western University?
 Unfortunately, due to COVID-19, we are unable to accommodate off-site participants attending in-person.  If you wish to attend Brainhack Western 2021 and are not affiliated with Western University or any of its affiliates, you are more than welcome to register and attend virtually. 
