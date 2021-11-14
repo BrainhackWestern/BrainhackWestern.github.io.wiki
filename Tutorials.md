@@ -3,7 +3,7 @@ Welcome to the tutorial page of Brainhack Western 2021! A short description of t
 ### Table of contents
 The tutorials are ordered based on the Brainhack Western 2021 tutorial schedule.
 
-* [Intro to Image Manipulation](#image_manip)
+* [Working with MRI Data in Python](#image_manip)
 * [Intro to Datalad](#datalad)
 * [Intro to fMRI](#fmri)
 * [Intro to Meta-analyses for neuroimaging data](#metaanalysis)
@@ -14,7 +14,7 @@ The tutorials are ordered based on the Brainhack Western 2021 tutorial schedule.
 
 ***
 
-### Intro to Image Manipulation <a name=image_manip></a>
+### Working with MRI Data in Python <a name=image_manip></a>
 
 Organizer: Brad Karat
 
