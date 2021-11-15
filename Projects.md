@@ -1,7 +1,7 @@
-Welcome to the project page of Brainhack Western 2021! Please post a short description of your projects below.
+Welcome to the project page of Brainhack Western 2021!
 
 ### Table of contents
-The projects are ordered based on when participants added them. Here's a list if you're here browsing. Make sure to add your own when you update this wiki page.
+The projects are ordered based on when participants added them. Here's a list if you're here browsing.
 
 * [BIDS - Creating the events.tsv file](#bidsevents)
 * [Automated skull-stripping fetal MRI data](#skullstripfetalMRI)
