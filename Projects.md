@@ -5,6 +5,7 @@ The projects are ordered based on when participants added them. Here's a list if
 
 * [BIDS - Creating the events.tsv file](#bidsevents)
 * [Automated skull-stripping fetal MRI data](#skullstripfetalMRI)
+* [Building a Jupyter Book tutorial for intracellular electrophysiology analysis in python](#cellphys)
 * [Placeholder](#placeholder)
 
 
@@ -21,6 +22,11 @@ While most of the steps to create a valid BIDS (Brain Imaging Data Structure) di
 Emily Nichols
 
 My project has to do with skull-stripping fetal fMRI data - traditional tools don’t work on fetal fMRI because of the surrounding tissue and the lack of a clear skull, which means 1000s of hours are spent manually segmenting the brain. There are some tools available, but they don’t work well and still result in many hours spent fixing the automatic segmentations. I’m hoping to improve upon available tools so that automated segmentation works.
+
+**Building a Jupyter Book tutorial for intracellular electrophysiology analysis in python**<a name=cellphys></a> \
+Sam Mestern (@sammestern)
+
+Intracellular electrophysiology experiments – specifically patch-clamp and its associated methodology – produce immense datasets consisting of highly structured time-series data. While many sub-fields of neuroscience have adopted standardized beginner-friendly computational analyses/tools, the intracellular patch-clamp field still lacks standardized & beginner-friendly analyses. Many intracellular papers rely on manual analysis with proprietary tools/code. For this brainhack project, we will build a [jupyter book](https://jupyterbook.org/intro.html) outlining some basic analysis that can be done on patch-clamp data, with a focus on building pipelines for batch analysis of patch-clamp data. The tutorials will utilize open-source tools from various sources, including the Allen institute! An early form of the notebooks can be found [here](https://www.smestern.com/PCCA_demo/intro.html).
 
 **[Placeholder]**<a name=placeholder></a> \
 Author
