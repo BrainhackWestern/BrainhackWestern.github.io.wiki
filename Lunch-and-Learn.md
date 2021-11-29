@@ -6,7 +6,7 @@ Below you will find descriptions of virtual lunch and learn talks.
 
 ***
 
-### Thursday, December 2 - 12:30-13:00 (EST)
+### Thursday, December 2 - 12:30-13:30 (EST) Zoom Room 2
 **Diversity in Academia: The Women in Neuroscience Repository (WiNRepo)** <a name=winrepo></a> \
 Speakers: Ana Luísa Pinho and Anibal Sólon
 
