@@ -6,6 +6,7 @@ The projects are ordered based on when participants added them. Here's a list if
 * [BIDS - Creating the events.tsv file](#bidsevents)
 * [Automated skull-stripping fetal MRI data](#skullstripfetalMRI)
 * [Building a Jupyter Book tutorial for intracellular electrophysiology analysis in python](#cellphys)
+* [Quality Control Visualization App](#qcviz)
 * [Placeholder](#placeholder)
 
 
@@ -29,7 +30,7 @@ Sam Mestern (@sammestern)
 Intracellular electrophysiology experiments – specifically patch-clamp and its associated methodology – produce immense datasets consisting of highly structured time-series data. While many sub-fields of neuroscience have adopted standardized beginner-friendly computational analyses/tools, the intracellular patch-clamp field still lacks standardized & beginner-friendly analyses. Many intracellular papers rely on manual analysis with proprietary tools/code. For this brainhack project, we will build a [jupyter book](https://jupyterbook.org/intro.html) outlining some basic analysis that can be done on patch-clamp data, with a focus on building pipelines for batch analysis of patch-clamp data. The tutorials will utilize open-source tools from various sources, including the Allen institute! An early form of the notebooks can be found [here](https://www.smestern.com/PCCA_demo/intro.html).
 
 **Quality Control Visualization App**<a name=qcviz></a> \
-Peter Van Dyken (@sammestern)
+Peter Van Dyken (@pvandyken)
 
 Many automated pipelines include some sort of HTML based Quality Control output, allowing you to quickly scan through visualizations of the results. These are all in-house, custom solutions; there's no easy way to generate nice QC interfaces without manually creating html files. The goal of this project is to design a ReactJS based webapp that reads a JSON file containing a structured account of all the data to be displayed. For instance, the json would have paths to all the images to be displayed, organized by view, subject, contrast, task, or any other arbitrary dimension. The web app would automatically organize all of the data into a clean, modern web app interface, allowing the user to view the data along any dimension. In other words, you could easily view all the different contrasts from a single subject, with a given view, or view all the subjects across a given condition, or any other arbitray "slice" of the data.
 
