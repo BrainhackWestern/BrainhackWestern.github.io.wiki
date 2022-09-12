@@ -15,6 +15,7 @@ Below you will find information about regarding projects and tutorials at Brainh
 ### 2021 <a name=bhg2021></a>
 * [Projects](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2021/wiki/Projects2021.md)
 * [Tutorials](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2021/wiki/Tutorials2021.md)
+* [Lunch and Learn](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2021/wiki/LunchandLearn2021.md)
 * [Summary](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2021/wiki/Summary2021.md)
 
 ### 2019 <a name=bhg2019></a>
