@@ -73,6 +73,7 @@ Using a workflow management tool to run your research analyses can make it much 
 ### Unintended racial bias in predictive modeling
 
 Organizer: Suzanne Witt <a name=edi></a>
+
 Panelists: Lindsay Bodell, Luke Stark, Dan Lizotte, TBA
 
 #### Synopsis
