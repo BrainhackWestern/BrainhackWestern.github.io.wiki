@@ -10,6 +10,7 @@ The tutorials are currently not in any particular order.
 * [Research data management: from collection to sharing](#datamanagement)
 * [Data visualization: Designing and constructing informative graphics](#datavisualization)
 * [Reproducible data analysis with workflows](#workflows)
+* [Unintended racial bias in predictive modeling: a panel discussion](#edi)
 
 ***
 
@@ -67,6 +68,13 @@ Organizer: Tristan Kuehn
 
 #### Synopsis
 Using a workflow management tool to run your research analyses can make it much easier to remember what you’ve done with your data, make small adjustments, and describe your analyses to others in a reproducible way. In this tutorial, you’ll learn about what a workflow management tool is, why you might want to use one, and how to write your analyses as workflows. As an example, we’ll go over SnakeBIDS, a Western-grown workflow management tool for handling BIDS-formatted neuroimaging data.
+
+### Unintended racial bias in predictive modeling
+
+Organizer: Suzanne Witt
+
+#### Synopsis
+Come hear both psychology and data science faculty discuss the implications of a recently published paper, *Cross-ethnicity/race generalization failure of behavioral prediction from rest-state functional connectivity* ([DOI: 10.1126/sciadv.abj1812](https://doi.org/10.1126/sciadv.abj1812)).  This paper addresses how machine learning algorithms may increase, rather than alleviate, bias and unfairness against specific equity deserving populations.  Learn why collecting diverse study populations is important for the generalizability of results and how naively applying machine learning algorithms to large datasets may lead to the perpetuation of unfair biases against minority populations.  Also, learn about inherent biases that may exist in many commonly used measurement techniques and tools.
 
 
 
