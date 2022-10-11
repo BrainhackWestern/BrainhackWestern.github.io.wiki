@@ -11,6 +11,7 @@ The tutorials are currently not in any particular order.
 * [Data visualization: Designing and constructing informative graphics](#datavisualization)
 * [Reproducible data analysis with workflows](#workflows)
 * [Unintended racial bias in predictive modeling: a panel discussion](#edi)
+* [A brief introduction to MRI](#mri)
 
 ***
 
@@ -75,6 +76,13 @@ Organizer: Suzanne Witt <a name=edi></a>
 
 #### Synopsis
 Come hear both psychology and data science faculty discuss the implications of a recently published paper, *Cross-ethnicity/race generalization failure of behavioral prediction from rest-state functional connectivity* ([DOI: 10.1126/sciadv.abj1812](https://doi.org/10.1126/sciadv.abj1812)).  This paper addresses how machine learning algorithms may increase, rather than alleviate, bias and unfairness against equity deserving populations.  Learn why collecting diverse study populations is important for the generalizability of results and how naively applying machine learning algorithms to large datasets may lead to the perpetuation of unfair biases against minority populations.  Also, learn about inherent biases that may exist in many commonly used measurement techniques and tools.
+
+### A brief introduction to MRI <a name=mri></a>
+
+Organizer: Brad Karat
+
+#### Synopsis
+This tutorial will provide a basic introduction to MRI. We will cover where the MRI signal is originating from, what are the different contrasts, basic pulse sequences for acquiring an image, how to reconstruct and visualize an image from DICOM to NIFTI, and unique MRI contrasts such as diffusion or functional imaging.
 
 
 
