@@ -14,7 +14,7 @@ The tutorials are currently not in any particular order.
 
 ***
 
-### FANBIDS <a name=image_manip></a>
+### FANBIDS <a name=fanbids></a>
 
 Organizer: Kevin Stubbs
 
@@ -27,42 +27,42 @@ datasets,  and  (3)  promoting  an  ecosystem  of  widely  compatible  tools.  T
 example  tools  will be  presented:  cardiac-based  channel  screening  and  a  figure  generation  module.  A 
 workflow manager that applies the framework will also be shown.
 
-### The brain in time
+### The brain in time <a name=eegmachine></a>
 
 Organizer: Diana Dima
 
 #### Synopsis
 This tutorial will cover the basics of EEG data analysis, with a focus on how we can use tools from machine learning and computer vision to investigate rich spatiotemporally resolved datasets. There will be an interactive component allowing participants to look at real EEG data and try out analysis steps.
 
-### Data mining
+### Data mining <a name=metaanalyses></a>
 
 Organizer: Suzanne Witt
 
 #### Synopsis
 Meta-analyses of neuroimaging data are a good way to get started with understanding neuroimaging and task-based neural processing, as well as, answer research questions that may not be easily addressed with by traditional data collection.  This tutorial will cover the various aspects of designing a meta-analysis and some of the more popular methods, including both topic- and contrast-based meta-analyses and coordinate- and image-based meta-analyses. Some hands-on work with the python-based tool NiMARE with a sample dataset will be included to help attendees appreciate some of the nuances between the various types of meta-analyses.  A new, web-driven all-in-one meta-analysis toolbox will also be introduced.
 
-### Demystifying Git
+### Demystifying Git <a name=git></a>
 
 Organizer: Suzanne Witt
 
 #### Synopsis
 Git offers a simple and powerful way to track changes and automatically version control scripts and workflows, making collaborative coding much simpler. This hands-on tutorial will introduce new Git and GitHub users to the basics of the three-stage directory structure of Git, commits, branching, merge conflicts, forking, and pull requests.  Both basic command line and GUI-based approaches will be covered.  This tutorial is designed for people with little to no prior experience with Git and GitHub.  More advanced topics, such as Git actions, will be mentioned but not covered.  Come prepared with a GitHub account and and GitHub desktop installed (https://desktop.github.com).  It is not necessary to install the Git sourcecode.  (See https://git-scm.com/downloads/guis for a more complete list of GUI-based Git clients.)
 
-### Research data management
+### Research data management <a name=datamanagement></a>
 
 Organizer: Tristan Kuehn
 
 #### Synopsis
 Handling data can be a challenge, and it’s best to think about it before you need to organize it on a deadline. In this tutorial you’ll learn best practices for collecting, storing, processing, and sharing your data. We’ll go over writing a Data Management Plan, formatting your data with BIDS and other open standards, and version controlling your data with DataLad, and uploading to a public repository.
 
-### Data visualization
+### Data visualization <a name=datavisualization></a>
 
 Organizer: Tristan Kuehn
 
 #### Synopsis
 A great data visualization can effectively demonstrate the arguments you’re making in a paper. In this tutorial you’ll learn about designing informative graphics, and how to use one of a selection of tools to combine your design and data into a paper-ready graphic. We’ll go over tools in Python, but most of the concepts should be transferable to your toolset of choice.
 
-### Reproducible data analysis
+### Reproducible data analysis <a name=workflows></a>
 
 Organizer: Tristan Kuehn
 
@@ -71,7 +71,7 @@ Using a workflow management tool to run your research analyses can make it much 
 
 ### Unintended racial bias in predictive modeling
 
-Organizer: Suzanne Witt
+Organizer: Suzanne Witt <a name=edi></a>
 
 #### Synopsis
 Come hear both psychology and data science faculty discuss the implications of a recently published paper, *Cross-ethnicity/race generalization failure of behavioral prediction from rest-state functional connectivity* ([DOI: 10.1126/sciadv.abj1812](https://doi.org/10.1126/sciadv.abj1812)).  This paper addresses how machine learning algorithms may increase, rather than alleviate, bias and unfairness against specific equity deserving populations.  Learn why collecting diverse study populations is important for the generalizability of results and how naively applying machine learning algorithms to large datasets may lead to the perpetuation of unfair biases against minority populations.  Also, learn about inherent biases that may exist in many commonly used measurement techniques and tools.
