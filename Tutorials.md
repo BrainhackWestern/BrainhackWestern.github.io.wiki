@@ -38,14 +38,14 @@ This tutorial will cover the basics of EEG data analysis, with a focus on how we
 Organizer: Suzanne Witt
 
 #### Synopsis
-Meta-analyses of neuroimaging data are a good way to get started with understanding neuroimaging and task-based neural processing. This tutorial will cover the various aspects of designing a meta-analysis and some of the more popular methods, including both topic- and contrast-based meta-analyses and coordinate- and image-based meta-analyses. Some hands-on work with the python-based tool NiMARE with a sample dataset will be included to help attendees appreciate some of the nuances between the various types of meta-analyses.
+Meta-analyses of neuroimaging data are a good way to get started with understanding neuroimaging and task-based neural processing, as well as, answer research questions that may not be easily addressed with by traditional data collection.  This tutorial will cover the various aspects of designing a meta-analysis and some of the more popular methods, including both topic- and contrast-based meta-analyses and coordinate- and image-based meta-analyses. Some hands-on work with the python-based tool NiMARE with a sample dataset will be included to help attendees appreciate some of the nuances between the various types of meta-analyses.  A new, web-driven all-in-one meta-analysis toolbox will also be introduced.
 
 ### Demystifying Git
 
 Organizer: Suzanne Witt
 
 #### Synopsis
-This hands-on tutorial will introduce new git and GitHub users to the basics of the three-stage directory structure of git, how to make commits, branching, merge conflicts, forking, and pull requests.  Both basic command line and GUI-based approaches will be covered.  This tutorial is designed for attendees with little to no prior experience with git and GitHub.  More advanced topics, such as git actions, will be mentioned but not covered.
+Git offers a simple and powerful way to track changes and automatically version control scripts and workflows, making collaborative coding much simpler. This hands-on tutorial will introduce new Git and GitHub users to the basics of the three-stage directory structure of Git, commits, branching, merge conflicts, forking, and pull requests.  Both basic command line and GUI-based approaches will be covered.  This tutorial is designed for people with little to no prior experience with Git and GitHub.  More advanced topics, such as Git actions, will be mentioned but not covered.  Come prepared with a GitHub account and and GitHub desktop installed (https://desktop.github.com).  It is not necessary to install the Git sourcecode.  (See https://git-scm.com/downloads/guis for a more complete list of GUI-based Git clients.)
 
 ### Research data management
 
