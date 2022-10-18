@@ -12,6 +12,8 @@ The tutorials are currently not in any particular order.
 * [Reproducible data analysis with workflows](#workflows)
 * [Unintended racial bias in predictive modeling: a panel discussion](#edi)
 * [A brief introduction to MRI](#mri)
+* [An introduction to behavioral data](#behavior)
+* [Neuroanatomy for researchers: a focus on deep-brain stimulation targets](#dbs)
 
 ***
 
@@ -85,6 +87,20 @@ Organizer: Brad Karat
 
 #### Synopsis
 This tutorial will provide a basic introduction to MRI. We will cover where the MRI signal is originating from, what are the different contrasts, basic pulse sequences for acquiring an image, how to reconstruct and visualize an image from DICOM to NIFTI, and unique MRI contrasts such as diffusion or functional imaging.
+
+### An introduction to behavioral data <a name=behavior></a>
+
+Organizers: Priya Kalra and Anthony Cruz
+
+#### Synopsis:
+Coming soon
+
+### Neuroanatomy for researchers: a focus on deep-brain stimulation <a name=dbs></a>
+
+Organizer: Alaa Taha
+
+#### Synopsis:
+Coming soon
 
 
 
