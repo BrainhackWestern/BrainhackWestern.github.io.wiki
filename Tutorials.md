@@ -13,7 +13,7 @@ The tutorials are currently not in any particular order.
 * [Unintended racial bias in predictive modeling: a panel discussion](#edi)
 * [A brief introduction to MRI](#mri)
 * [An introduction to behavioral data](#behavior)
-* [Neuroanatomy for researchers: a focus on deep-brain stimulation targets](#dbs)
+* [Open-Stereotaxy: tools for teaching neuroanatomy and neurosurgical applications](#anat)
 
 ***
 
@@ -95,7 +95,7 @@ Organizers: Priya Kalra and Anthony Cruz
 #### Synopsis:
 Coming soon
 
-### Open-Stereotaxy: tools for teaching neuroanatomy and neurosurgical applications <a name=dbs></a>
+### Open-Stereotaxy: tools for teaching neuroanatomy and neurosurgical applications <a name=anat></a>
 
 Organizer: Alaa Taha
 
