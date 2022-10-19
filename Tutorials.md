@@ -13,7 +13,7 @@ The tutorials are currently not in any particular order.
 * [Unintended racial bias in predictive modeling: a panel discussion](#edi)
 * [A brief introduction to MRI](#mri)
 * [Modern Realities of Behavioral Research](#behavior)
-* [Open-Stereotaxy: tools for teaching neuroanatomy and neurosurgical applications](#anat)
+* [Neuroanatomy for Researchers: a Focus on Surgical Targets](#anat)
 
 ***
 
@@ -95,7 +95,7 @@ Organizers: Priya Kalra and Anthony Cruz
 #### Synopsis:
 This tutorial will cover the basics of behavioral data collection and analysis in neuroscience-adjacent fields such as cognitive psychology.  The session will provide a broad overview of the topic, ranging from basics of behavioral experiment design, stimulus presentation, and data collection and analysis, to emerging data analysis techniques and online data collection.  Throughout, the software options available for each step will be briefly discussed. No previous knowledge or experience is expected.
 
-### Open-Stereotaxy: tools for teaching neuroanatomy and neurosurgical applications <a name=anat></a>
+### Neuroanatomy for Researchers: a Focus on Surgical Targets <a name=anat></a>
 
 Organizer: Alaa Taha
 
