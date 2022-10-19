@@ -12,7 +12,7 @@ The tutorials are currently not in any particular order.
 * [Reproducible data analysis with workflows](#workflows)
 * [Unintended racial bias in predictive modeling: a panel discussion](#edi)
 * [A brief introduction to MRI](#mri)
-* [An introduction to behavioral data](#behavior)
+* [Modern Realities of Behavioral Research](#behavior)
 * [Open-Stereotaxy: tools for teaching neuroanatomy and neurosurgical applications](#anat)
 
 ***
@@ -88,12 +88,12 @@ Organizer: Brad Karat
 #### Synopsis
 This tutorial will provide a basic introduction to MRI. We will cover where the MRI signal is originating from, what are the different contrasts, basic pulse sequences for acquiring an image, how to reconstruct and visualize an image from DICOM to NIFTI, and unique MRI contrasts such as diffusion or functional imaging.
 
-### An introduction to behavioral data <a name=behavior></a>
+### Modern realities of behavioral research <a name=behavior></a>
 
 Organizers: Priya Kalra and Anthony Cruz
 
 #### Synopsis:
-Coming soon
+This tutorial will cover the basics of behavioral data collection and analysis in neuroscience-adjacent fields such as cognitive psychology.  The session will provide a broad overview of the topic, ranging from basics of behavioral experiment design, stimulus presentation, and data collection and analysis, to emerging data analysis techniques and online data collection.  Throughout, the software options available for each step will be briefly discussed. No previous knowledge or experience is expected.
 
 ### Open-Stereotaxy: tools for teaching neuroanatomy and neurosurgical applications <a name=anat></a>
 
