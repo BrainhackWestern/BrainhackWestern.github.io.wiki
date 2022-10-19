@@ -95,12 +95,18 @@ Organizers: Priya Kalra and Anthony Cruz
 #### Synopsis:
 Coming soon
 
-### Neuroanatomy for researchers: a focus on deep-brain stimulation <a name=dbs></a>
+### Open-Stereotaxy: tools for teaching neuroanatomy and neurosurgical applications <a name=dbs></a>
 
 Organizer: Alaa Taha
 
 #### Synopsis:
-Coming soon
+In this tutorial, we will begin with a basic introduction to neuroanatomy then briefly discuss the hippocampus, basal ganglia structures, midbrain, and relatively uncharted zona incerta. Taking on a clinical lens, we will explore how these structures could be crucial targets during functional neurosurgical procedures.
+
+We end our tutorial with 3 mini-software demo stations:
+
+1. learning neuroanatomy using an open and validated anatomical fiducial framework (AFIDs; https://validator.afids.io/),
+2. reviewing introduced anatomy in the context of a surgical case using a virtual reality headset, and
+3. applying our functional neuroanatomy knowledge to plan a surgical case using a fully open-source software (trajectoryGuide; https://trajectoryguide.greydongilmore.com/).
 
 
 
