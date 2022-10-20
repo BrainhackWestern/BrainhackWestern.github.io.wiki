@@ -18,8 +18,14 @@ Brainhack Western 2022 will be following all Western University campus rules reg
 ### How much does it cost?
 The cost of the event is $5 CAD!
 
+### What does registration include?
+In-person registration includes breakfast, lunch, and snacks on all three days.  In-person attendees are also able to participate in any or all tutorials and the in-person project hacking.  Virtual attendees will be provided with zoom links that will allow them to attend any or all tutorials.
+
+### Do I need to register if I only want to hack?
+Yes!  Anyone wishing to participate in any aspect of Brainhack Western 2022, even just hacking, needs to register.
+
 ### Is it possible to attend if I am not affiliated with Western University?
-Unfortunately, we are still unable to accommodate off-site participants attending in-person.  If you wish to attend Brainhack Western 2022 and are not affiliated with Western University or any of its affiliates, you are more than welcome to register and attend the tutorials virtually. 
+We are able to accommodate non-Western University affiliated attendees.  Please note that all attendees will need to follow Western University COVID-19 campus rules, which include being fully vaccinated and masking in classroom settings.  We reserve the right to inspect COVID-19 vaccination records for non-Western affiliated attendees.  Note that Brainhack Western does not offer travel stipends.  Attendees traveling to London, ON are wholly responsible for their own travel, lodging, and any meals not already included with registration.
 
 ### Will there be food?
 Yes! For on-site attendees, breakfast, lunch, snacks, non-alcoholic beverages, and coffee will be provided throughout the event. Please indicate any dietary preferences or restrictions when you register.  Also, to cut down on waste, please bring your own coffee mug and/or water bottle.
