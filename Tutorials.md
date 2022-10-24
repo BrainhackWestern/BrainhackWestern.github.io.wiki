@@ -76,7 +76,7 @@ Using a workflow management tool to run your research analyses can make it much 
 
 Organizer: Suzanne Witt <a name=edi></a>
 
-Panelists: Lindsay Bodell, Luke Stark, Dan Lizotte, TBA
+Panelists: Lindsay Bodell, Luke Stark, Dan Lizotte, Amanda Moehring
 
 #### Synopsis
 Come hear both psychology and data science faculty discuss the implications of a recently published paper, *Cross-ethnicity/race generalization failure of behavioral prediction from rest-state functional connectivity* ([DOI: 10.1126/sciadv.abj1812](https://doi.org/10.1126/sciadv.abj1812)).  This paper addresses how machine learning algorithms may increase, rather than alleviate, bias and unfairness against equity deserving populations.  Learn why collecting diverse study populations is important for the generalizability of results and how naively applying machine learning algorithms to large datasets may lead to the perpetuation of unfair biases against minority populations.  Also, learn about inherent biases that may exist in many commonly used measurement techniques and tools.
