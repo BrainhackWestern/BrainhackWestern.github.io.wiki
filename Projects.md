@@ -28,8 +28,7 @@ Liam Bilbie ([@LiamBilbie](https://github.com/LiamBilbie))
 Application that uses a web-based front end where users can submit brain MRI volumes. The data is then processed on the application backend, a 3D model is generated, and is then accessible in a AR/VR environment. We are using the MERN stack for the web component and C#/Unity for the AR/VR application. We would love to work with people who have experience with MRI volumetric segmentation or are interested in VR/AR data visualization. :slightly_smiling_face:
 
 **Functional Atlas Explorer**<a name=atlasexplorer></a> \
-Caroline Nettekoven ([@carobellum](https://github.com/carobellum))
-Ladan Shahshahani ([@lshahsha](https://github.com/lshahsha))
+Caroline Nettekoven ([@carobellum](https://github.com/carobellum)) and Ladan Shahshahani ([@lshahsha](https://github.com/lshahsha))
 
 “What does the inferior frontal gyrus do?” Googling this question returns 93,400,000 results. A skim read of paper abstracts will give you some ideas about its functions. But wouldn’t it be useful to have an interactive map where you can explore these functions in the brain? Imagine clicking on a brain region and getting a word cloud of functions that this region is highly involved in. That’s what we will build!
 
