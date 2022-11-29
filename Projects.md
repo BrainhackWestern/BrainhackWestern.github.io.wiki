@@ -7,6 +7,7 @@ The projects are ordered based on when participants added them. Here's a list if
 
 * [Safer Multimodal Teleoperation of (Simulated) Robots](#multimodal-teleop)
 * [Brain3DVis: AR/MR MRI Visualizer](#brain3dvis)
+* [Functional Atlas Explorer](#atlasexplorer)
 * [Placeholder](#placeholder)
 
 
@@ -25,6 +26,17 @@ For now, we could pick a particular type of simulated robot (industrial arms, RC
 Liam Bilbie ([@LiamBilbie](https://github.com/LiamBilbie))
 
 Application that uses a web-based front end where users can submit brain MRI volumes. The data is then processed on the application backend, a 3D model is generated, and is then accessible in a AR/VR environment. We are using the MERN stack for the web component and C#/Unity for the AR/VR application. We would love to work with people who have experience with MRI volumetric segmentation or are interested in VR/AR data visualization. :slightly_smiling_face:
+
+**Functional Atlas Explorer**<a name=atlasexplorer></a> \
+Caroline Nettekoven ([@carobellum](https://github.com/carobellum))
+
+“What does the inferior frontal gyrus do?” Googling this question returns 93,400,000 results. A skim read of paper abstracts will give you some ideas about its functions. But wouldn’t it be useful to have an interactive map where you can explore these functions in the brain? Imagine clicking on a brain region and getting a word cloud of functions that this region is highly involved in. That’s what we will build!
+
+We will create an interactive tool, useful for anyone wanting to explore their own functional data or openly available functional datasets. Together with our functional fusion toolbox (in-house & soon to be released), it lets you integrate information from many different openly available datasets (Human Connectome Project, etc).
+
+During the project you will be able to use our existing toolbox to explore these large datasets - as well as your own data! In addition, this interactive map will provide a side by side view of your desired brain regions and their connections with other brain regions. Click on a region and you get a map of its functional connectivity to all other regions in the brain.
+
+The tool will help synthesize findings across studies (think Neurosynth, but directly based on fMRI data) and aid interpretation of results as well as planning of future experiments.
 
 [Placeholder text]
 
