@@ -29,6 +29,7 @@ Application that uses a web-based front end where users can submit brain MRI vol
 
 **Functional Atlas Explorer**<a name=atlasexplorer></a> \
 Caroline Nettekoven ([@carobellum](https://github.com/carobellum))
+Ladan Shahshahani ([@lshahsha](https://github.com/lshahsha))
 
 “What does the inferior frontal gyrus do?” Googling this question returns 93,400,000 results. A skim read of paper abstracts will give you some ideas about its functions. But wouldn’t it be useful to have an interactive map where you can explore these functions in the brain? Imagine clicking on a brain region and getting a word cloud of functions that this region is highly involved in. That’s what we will build!
 
