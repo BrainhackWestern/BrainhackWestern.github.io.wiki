@@ -8,6 +8,7 @@ The projects are ordered based on when participants added them. Here's a list if
 * [Safer Multimodal Teleoperation of (Simulated) Robots](#multimodal-teleop)
 * [Brain3DVis: AR/MR MRI Visualizer](#brain3dvis)
 * [Functional Atlas Explorer](#atlasexplorer)
+* [DWI Fiducials](#dwifiducials)
 * [Placeholder](#placeholder)
 
 
@@ -37,6 +38,14 @@ We will create an interactive tool, useful for anyone wanting to explore their o
 During the project you will be able to use our existing toolbox to explore these large datasets - as well as your own data! In addition, this interactive map will provide a side by side view of your desired brain regions and their connections with other brain regions. Click on a region and you get a map of its functional connectivity to all other regions in the brain.
 
 The tool will help synthesize findings across studies (think Neurosynth, but directly based on fMRI data) and aid interpretation of results as well as planning of future experiments.
+
+**DWI Fiducials**<a name=dwifiducials><\a> \
+Arun Thurairajah
+
+Diffusion-Weighted Imaging (DWI) is a variant of the standard MRI sequence examining the diffusion rate of water molecules.  DWI or Diffusion MRI has allowed for the improved study of white matter pathways across both diseased and healthy patients.
+The goal of the diffusion Fiducials or dFIDs project is to identify a set of anatomical landmarks on a variety of Diffusion-Weighted MRI images that are both salient and have functional significance.  This will be an extension of the previous Anatomical Fiducials (AFIDs) project that has localized a set of 32 clinically-relevant landmarks in humans, macaques, and PD patients in multiple imaging acquisitions (see https://doi.org/10.1002/hbm.24693).
+
+We are looking for students, researchers, and clinicians to determine potential fiducials across various acquisition types and models in DWI.  Those with experience in acquiring diffusion images or who have an interest in neuroimaging or anatomy are welcome to join!
 
 [Placeholder text]
 
