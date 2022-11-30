@@ -39,7 +39,7 @@ During the project you will be able to use our existing toolbox to explore these
 
 The tool will help synthesize findings across studies (think Neurosynth, but directly based on fMRI data) and aid interpretation of results as well as planning of future experiments.
 
-**DWI Fiducials**<a name=dwifiducials><\a> \
+**DWI Fiducials**<a name=dwifiducials></a> \
 Arun Thurairajah
 
 Diffusion-Weighted Imaging (DWI) is a variant of the standard MRI sequence examining the diffusion rate of water molecules.  DWI or Diffusion MRI has allowed for the improved study of white matter pathways across both diseased and healthy patients.
