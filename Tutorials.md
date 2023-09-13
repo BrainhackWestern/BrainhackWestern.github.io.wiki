@@ -14,6 +14,7 @@ The tutorials are currently not in any particular order.
 * [A brief introduction to MRI](#mri)
 * [Modern Realities of Behavioral Research](#behavior)
 * [Neuroanatomy for Researchers: a Focus on Surgical Targets](#anat)
+* [Introduction to EEG](#eeg)
 
 ***
 
@@ -101,6 +102,12 @@ We end our tutorial with 3 mini-software demo stations:
 1. learning neuroanatomy using an open and validated anatomical fiducial framework (AFIDs; https://validator.afids.io/),
 2. reviewing introduced anatomy in the context of a surgical case using a virtual reality headset, and
 3. applying our functional neuroanatomy knowledge to plan a surgical case using a fully open-source software (trajectoryGuide; https://trajectoryguide.greydongilmore.com/).
+
+### Introduction to EEG <a name=eeg></a>
+
+Organizer: Mauricio Cespedes Tenorio
+
+This tutorial will explore the essentials of EEG, including its origin, conventions and related modalities. From there, we’ll step into the world of EEG analysis, from time domain to time-frequency analysis, all while getting hands-on sessions with Python. Finally, the tutorial will cover a bit on the important role of preprocessing in EEG. Discover the fascinating world of EEG with Python.
 
 
 
