@@ -1,4 +1,4 @@
-Welcome to the tutorial page of Brainhack Western 2022! A short description of the tutorials being taught are available below. 
+Welcome to the tutorial page of Brainhack Western 2023! A short description of the tutorials being taught are available below. 
 
 ### Table of contents
 The tutorials are currently not in any particular order.
