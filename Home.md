@@ -6,12 +6,18 @@ Below you will find information about regarding projects and tutorials at Brainh
 * [Lunch and Learn](https://github.com/BrainhackWestern/BrainhackWestern.github.io/wiki/Lunch-and-Learn)
 * [Frequently Asked Questions (FAQs)](https://github.com/BrainhackWestern/BrainhackWestern.github.io/wiki/Frequently-Asked-Questions)
 * [Archives](#archives)
+  * [2022](#bhw2022)
   * [2021](#bhg2021)
   * [2019](#bhg2019)
   * [2018](#bhg2018)
 
 ***
 ## Archives <a name=archives></a>
+### 2022 <a name=bhg2021></a>
+* [Projects](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2022/wiki/Projects2022.md)
+* [Tutorials](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2022/wiki/Tutorials2022.md)
+* [Summary](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2022/wiki/Summary2022.md)
+
 ### 2021 <a name=bhg2021></a>
 * [Projects](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2021/wiki/Projects2021.md)
 * [Tutorials](https://github.com/BrainhackWestern/BrainhackWestern.github.io/blob/2021/wiki/Tutorials2021.md)
