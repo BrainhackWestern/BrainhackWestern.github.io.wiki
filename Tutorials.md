@@ -3,39 +3,33 @@ Welcome to the tutorial page of Brainhack Western 2022! A short description of t
 ### Table of contents
 The tutorials are currently not in any particular order.
 
-* [FANBIDS: A framework for analyzing fNIRS data with BIDS](#fanbids)
-* [The brain in time: data analysis and machine learning for EEG](#eegmachine)
+* [Diffusion (DTI) and functional (fMRI) MRI: imaging beyond structure](#dtifmri)
+* [Writing research impact statements: a micro workshop on drafting an elevator pitch](#impact)
 * [Data mining: meta-analyses for neuroimaging data](#metaanalyses)
-* [Demystifying Git and GitHub](#git)
+* [Research code management: best practices](#codemanagement)
 * [Research data management: from collection to sharing](#datamanagement)
 * [Data visualization: Designing and constructing informative graphics](#datavisualization)
 * [Reproducible data analysis with workflows](#workflows)
-* [Unintended racial bias in predictive modeling: a panel discussion](#edi)
+* [Open science and data sharing in the context of Indigenous Research: a panel discussion](#edi)
 * [A brief introduction to MRI](#mri)
 * [Modern Realities of Behavioral Research](#behavior)
 * [Neuroanatomy for Researchers: a Focus on Surgical Targets](#anat)
 
 ***
 
-### FANBIDS <a name=fanbids></a>
+### DTI and fMRI <a name=dtifmri></a>
 
-Organizer: Kevin Stubbs
-
-#### Synopsis
-FANBIDS is a collection of guidelines and MATLAB utilities that extends the benefits 
-of  BIDS  to  fNIRS  data  at  every  stage  of  processing.  The  framework  is  not  tied  to  any  single 
-toolbox and aims to eventually  facilitate  cross-toolbox interactions. The  primary  benefits  include 
-(1)  producing  file  structures  that  are  intuitive,  descriptive,  and  portable,  (2)  scaling  well  to  large 
-datasets,  and  (3)  promoting  an  ecosystem  of  widely  compatible  tools.  Two  fully  functional 
-example  tools  will be  presented:  cardiac-based  channel  screening  and  a  figure  generation  module.  A 
-workflow manager that applies the framework will also be shown.
-
-### The brain in time <a name=eegmachine></a>
-
-Organizer: Diana Dima
+Organizers: Farah Mushtaha and Suzanne Witt
 
 #### Synopsis
-This tutorial will cover the basics of EEG data analysis, with a focus on how we can use tools from machine learning and computer vision to investigate rich spatiotemporally resolved datasets. There will be an interactive component allowing participants to look at real EEG data and try out analysis steps.
+
+
+### Writing research impact statements <a name=impact></a>
+
+Organizer: Suzanne Witt
+
+#### Synopsis
+This micro workshop (based on MIT's Impact course) will cover what an impact statement is in the context of research.  Most of the workshop will be devoted to attendees working in small groups drafting impact statements for their own research suitable for the proverbial elevator pitch or meet-and-greet scenarios.
 
 ### Data mining <a name=metaanalyses></a>
 
@@ -44,12 +38,12 @@ Organizer: Suzanne Witt
 #### Synopsis
 Meta-analyses of neuroimaging data are a good way to get started with understanding neuroimaging and task-based neural processing, as well as, answer research questions that may not be easily addressed with by traditional data collection.  This tutorial will cover the various aspects of designing a meta-analysis and some of the more popular methods, including both topic- and contrast-based meta-analyses and coordinate- and image-based meta-analyses. Some hands-on work with the python-based tool NiMARE with a sample dataset will be included to help attendees appreciate some of the nuances between the various types of meta-analyses.  A new, web-driven all-in-one meta-analysis toolbox will also be introduced.
 
-### Demystifying Git <a name=git></a>
+### Research Code Management <a name=codemanagement></a>
 
-Organizer: Suzanne Witt
+Organizers: Suzanne Witt and Tristan Kuehn
 
 #### Synopsis
-Git offers a simple and powerful way to track changes and automatically version control scripts and workflows, making collaborative coding much simpler. This hands-on tutorial will introduce new Git and GitHub users to the basics of the three-stage directory structure of Git, commits, branching, merge conflicts, forking, and pull requests.  Both basic command line and GUI-based approaches will be covered.  This tutorial is designed for people with little to no prior experience with Git and GitHub.  More advanced topics, such as Git actions, will be mentioned but not covered.  Come prepared with a GitHub account and and GitHub desktop installed (https://desktop.github.com).  It is not necessary to install the Git sourcecode.  (See https://git-scm.com/downloads/guis for a more complete list of GUI-based Git clients.)
+This tutorial will cover best practices for managing research code with the ultimate goal of sharing it.  Aspects of Git and GitHub, including version control, branching, collaborations, etc. will be covered.  Additionally, new guidelines to help researchers assess how open and sharable their code is will be presented.
 
 ### Research data management <a name=datamanagement></a>
 
@@ -67,19 +61,19 @@ A great data visualization can effectively demonstrate the arguments you’re ma
 
 ### Reproducible data analysis <a name=workflows></a>
 
-Organizer: Tristan Kuehn
+Organizers: Tristan Kuehn
 
 #### Synopsis
 Using a workflow management tool to run your research analyses can make it much easier to remember what you’ve done with your data, make small adjustments, and describe your analyses to others in a reproducible way. In this tutorial, you’ll learn about what a workflow management tool is, why you might want to use one, and how to write your analyses as workflows. As an example, we’ll go over SnakeBIDS, a Western-grown workflow management tool for handling BIDS-formatted neuroimaging data.
 
-### Unintended racial bias in predictive modeling
+### Open science and data sharing in the context of Indigenous Research <a name=edi></a>
 
-Organizer: Suzanne Witt <a name=edi></a>
+Organizers: Keza Motlana and Suzanne Witt 
 
-Panelists: Lindsay Bodell, Luke Stark, Dan Lizotte, Amanda Moehring
+Panelists: TBA
 
 #### Synopsis
-Come hear both psychology and data science faculty discuss the implications of a recently published paper, *Cross-ethnicity/race generalization failure of behavioral prediction from rest-state functional connectivity* ([DOI: 10.1126/sciadv.abj1812](https://doi.org/10.1126/sciadv.abj1812)).  This paper addresses how machine learning algorithms may increase, rather than alleviate, bias and unfairness against equity deserving populations.  Learn why collecting diverse study populations is important for the generalizability of results and how naively applying machine learning algorithms to large datasets may lead to the perpetuation of unfair biases against minority populations.  Also, learn about inherent biases that may exist in many commonly used measurement techniques and tools.
+The rules, guidelines, and obligations when it comes to conducting Indigenous Research are different in Canada than for non-Indigenous populations.  Come learn about why these differences exist and how they relate to the open science and data sharing expectations that exist for much of neuroscience and neuroimaging research.
 
 ### A brief introduction to MRI <a name=mri></a>
 
