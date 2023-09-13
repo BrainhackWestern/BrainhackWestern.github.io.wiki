@@ -22,7 +22,7 @@ The tutorials are currently not in any particular order.
 Organizers: Farah Mushtaha and Suzanne Witt
 
 #### Synopsis
-
+This joint tutorial will cover both the basics of diffusion MRI and functional MRI.  For diffusion MRI, the basics of processing data from MRI acquisitions to computing diffusion tensors and tracking the structural connectome will be covered.  For functional MRI, the basics of what aspect of brain function fMRI measures to considerations for preprocessing fMRI data will be presented.  
 
 ### Writing research impact statements <a name=impact></a>
 
